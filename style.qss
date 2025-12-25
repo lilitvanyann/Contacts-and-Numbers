@@ -1,0 +1,190 @@
+/* ─── All Other QPushButton (BLUE) ────── */
+QPushButton {
+    background-color: #2196F3; /* BLUE */
+    color: #ffffff; /* WHITE text for contrast on blue */
+    border-radius: 12px;
+    padding: 8px 16px;
+    font-weight: bold;
+    border: 1px solid #1976D2;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #1976D2; /* darker blue on hover */
+    color: #ffffff; /* WHITE text */
+}
+
+QPushButton:pressed {
+    background-color: #1565C0;
+    color: #ffffff; /* WHITE text */
+}
+
+/* ─── Recent Call Button Only (GREEN) ─── */
+QPushButton#btnCall {
+    background-color: #2ECC71; /* GREEN */
+    color: #ffffff; /* WHITE text for contrast on green */
+    border-radius: 12px;
+    padding: 6px 12px; /* smaller padding for smaller text */
+    font-weight: bold;
+    border: 1px solid #27AE60;
+    font-size: 10px;  /* smaller text */
+}
+
+QPushButton#btnCall:hover {
+    background-color: #27AE60; /* darker green on hover */
+    color: #ffffff; /* WHITE text */
+}
+
+QPushButton#btnCall:pressed {
+    background-color: #219653;
+    color: #ffffff; /* WHITE text */
+}
+
+/* ─── End Call Button (RED) ───────────── */
+QPushButton#btnEndCall {
+    background-color: #C21807; /* RED */
+    color: #ffffff; /* WHITE text for contrast on red */
+    border-radius: 35px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QPushButton#btnEndCall:hover {
+    background-color: #D32F2F;
+    color: #ffffff;
+}
+
+QPushButton#btnEndCall:pressed {
+    background-color: #B71C1C;
+    color: #ffffff;
+}
+
+/* ─── QLineEdit / Search Field ─────────── */
+QLineEdit {
+    border: 2px solid #cccccc;
+    border-radius: 12px;
+    padding: 6px;            /* smaller padding */
+    background-color: #fafafa;
+    color: #000000;           /* BLACK text on light background */
+    font-weight: bold;
+    font-size: 12px;          /* smaller text */
+    selection-background-color: #2196F3;
+}
+
+QLineEdit:focus {
+    border: 2px solid #2196F3;
+    color: #000000; /* BLACK text */
+}
+
+/* ─── PIN Entry Screen ────────────────── */
+QLineEdit#editPin {
+    border: 2px solid #cccccc;
+    background-color: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+    color: #000000; /* BLACK text */
+    font-size: 18px;
+    font-weight: bold; /* BOLD */
+    text-align: center;
+}
+
+QLineEdit#editPin:focus {
+    border: 2px solid #2196F3;
+    background-color: rgba(255, 255, 255, 0.2); /* Slightly more opaque */
+    color: #000000; /* BLACK text */
+}
+
+/* ─── QScrollBar ───────── */
+QScrollBar:vertical {
+    border: none;
+    background: #f0f0f0;
+    width: 12px;
+    margin: 0px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background: #cccccc;
+    min-height: 30px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #bfbfbf;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background: #f0f0f0;
+    height: 12px;
+    margin: 0px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #cccccc;
+    min-width: 30px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #bfbfbf;
+}
+
+/* ─── ALL QLabels ───── */
+QLabel {
+    color: #000000; /* BLACK text */
+    font-family: "Segoe UI", "Arial", sans-serif;
+    font-size: 12px;   /* smaller text for contact/search/show all */
+    font-weight: bold; /* BOLD */
+    background-color: transparent;
+}
+
+/* ─── Call Status Text (NOT BOLD) ─────────────────── */
+#lblCalling {
+    color: #000000; /* BLACK text */
+    font-family: "Segoe UI", "Arial", sans-serif;
+    font-size: 20px;
+    font-weight: normal; /* NOT BOLD */
+    background-color: transparent;
+    text-align: center;
+}
+
+/* ─── Remove White Border from Screen ─── */
+QLabel[objectName^="screen"] {
+    border: none;
+    outline: none;
+}
+
+QStackedWidget {
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
+/* ─── All Text in Program ─────────────── */
+QWidget {
+    color: #000000; /* BLACK text everywhere */
+}
+
+QAbstractItemView {
+    color: #000000; /* BLACK text in lists/tables */
+}
+
+QTextEdit, QPlainTextEdit {
+    color: #000000; /* BLACK text */
+    font-weight: bold; /* BOLD */
+}
+
+QMenu, QMenuBar {
+    color: #000000; /* BLACK text */
+    font-weight: bold; /* BOLD */
+}
+
+/* ─── Table Headers (if not styled in code) ── */
+QHeaderView::section {
+    color: #000000; /* BLACK text */
+    font-weight: bold; /* BOLD */
+    background-color: #f5f5f5;
+    padding: 6px;       /* smaller padding */
+    font-size: 12px;    /* smaller text */
+}
